@@ -8,4 +8,5 @@
   <includeHelpInContents>true</includeHelpInContents>
   <content>Catalog.ВКМ_ОбслуживаниеКлиентаПрисоединенныеФайлы</content>
   <content>Document.ВКМ_ОбслуживаниеКлиента</content>
+  <content>Role.ВКМ_ДобавлениеИзменениеОбслуживаниеКлиента</content>
 </mdclass:Subsystem>
