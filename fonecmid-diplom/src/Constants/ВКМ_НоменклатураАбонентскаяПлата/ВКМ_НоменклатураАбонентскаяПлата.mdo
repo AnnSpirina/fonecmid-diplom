@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="95b10c1f-64db-409b-921d-f258a1b44162">
+  <producedTypes>
+    <managerType typeId="e49aa1fc-9f19-4084-a288-1aa2f0dab9f0" valueTypeId="5fea15d2-e1cb-4ded-a547-bbceae76731c"/>
+    <valueManagerType typeId="e2bc39bd-c329-4825-8b17-80cc3af9998d" valueTypeId="899edb56-db22-40b7-93c0-e3b9d2ea5778"/>
+    <valueKeyType typeId="9a37d937-3744-4994-8677-c9f6a1c925cb" valueTypeId="9b6aac17-000d-42c6-a77e-8bc7cbcde029"/>
+  </producedTypes>
+  <name>ВКМ_НоменклатураАбонентскаяПлата</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура (абонентская плата)</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Номенклатура</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -13,4 +13,6 @@
   <content>Constant.ВКМ_ТокенТелеграмБота</content>
   <content>Constant.ВКМ_ИдентификаторГруппыТелеграм</content>
   <content>Catalog.ВКМ_УведомленияТелеграмБоту</content>
+  <content>Constant.ВКМ_НоменклатураАбонентскаяПлата</content>
+  <content>Constant.ВКМ_НоменклатураРаботыСпециалиста</content>
 </mdclass:Subsystem>
