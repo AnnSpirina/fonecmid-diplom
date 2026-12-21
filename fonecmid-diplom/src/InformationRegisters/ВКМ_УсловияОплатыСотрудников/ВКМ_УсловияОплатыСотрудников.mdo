@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3003acb8-4132-4242-bd80-efcbea05a808">
+  <producedTypes>
+    <selectionType typeId="096567c8-1d21-45fd-945b-b28fad5f9e87" valueTypeId="b3d8df9d-e586-44a6-9a62-9a7a7ddff4dd"/>
+    <listType typeId="668fcc1d-d9be-4c9d-8316-0344e0de57eb" valueTypeId="17db101e-4224-46c3-bca7-1aae0e4d410d"/>
+    <managerType typeId="43a714e9-71dc-45fe-bd69-5e992312dd45" valueTypeId="bfc355a7-b6c8-49d4-9d81-e63652d109d3"/>
+    <recordSetType typeId="54b020a6-3b7c-4ef6-97ef-01e915cdc37c" valueTypeId="a5d1f443-f8d8-441d-a33e-db994fe8f7f9"/>
+    <recordKeyType typeId="714c7f98-b1a9-4934-ba21-f2b0ed1ae3ff" valueTypeId="d3fb4c61-08a3-4f9a-af8f-80217e87ff31"/>
+    <recordType typeId="13be3bc7-7ef7-41e1-97cc-ca2c14735169" valueTypeId="013e60dc-2114-4188-9658-57e5c76d143d"/>
+    <recordManagerType typeId="77a349c9-a2cb-4f1c-bdb4-ea957cb47fe6" valueTypeId="27ae17bf-11da-4198-af12-ec65a1d54ecc"/>
+  </producedTypes>
+  <name>ВКМ_УсловияОплатыСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Условия оплаты сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="d1c42318-2813-4e64-9e09-3dacac7dbe84">
+    <name>Оклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оклад</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3aae2140-ae24-4b67-8c76-a43303aea771">
+    <name>ПроцентОтРабот</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент от работ</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="9ae7458a-f942-4bac-9869-6d39a92c78b9">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

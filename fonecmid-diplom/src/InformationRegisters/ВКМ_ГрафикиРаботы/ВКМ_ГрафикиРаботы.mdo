@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5e8f284-3de4-4cc4-98eb-97f4dd80d3d2">
+  <producedTypes>
+    <selectionType typeId="194066f4-f715-4183-b3b5-952544d12092" valueTypeId="9e4ca6fa-9ad2-45b0-8905-ea6c42a8824a"/>
+    <listType typeId="c45a7d29-e199-4ad7-9dbc-8141b1884666" valueTypeId="b1c7d039-a389-4470-ba5a-e34b44d75499"/>
+    <managerType typeId="fb95231b-fca6-42d5-96d3-ba38044f43d7" valueTypeId="cff2e67b-0501-45bb-b178-8199dc1b25e9"/>
+    <recordSetType typeId="8ec8c2ba-0dad-4716-ad0c-1d3aa1da5184" valueTypeId="6914ebee-b226-41bb-91f1-6549d5c69d44"/>
+    <recordKeyType typeId="ad452b08-2bd0-4ff6-9357-449660af3e08" valueTypeId="59b23643-ed6b-42ab-a8de-3f766b250a36"/>
+    <recordType typeId="d49a3634-cf62-4260-80b6-5dbcc34c126b" valueTypeId="99c306ba-848e-46b7-a6ca-b94ed3d0b282"/>
+    <recordManagerType typeId="61b64158-f8d6-41f6-b552-8a8228f7c24e" valueTypeId="bae13479-8c1a-439a-b991-7df9e3591458"/>
+  </producedTypes>
+  <name>ВКМ_ГрафикиРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ВКМ_ГрафикиРаботы.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>График работы</value>
+  </recordPresentation>
+  <resources uuid="01bbf16c-db35-46bb-bbf1-2c80223c26f8">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="ddf7dcb3-fb2c-4ad6-8fc0-3c24957175b9">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="d266788e-11cf-419c-8a32-128568755c34">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

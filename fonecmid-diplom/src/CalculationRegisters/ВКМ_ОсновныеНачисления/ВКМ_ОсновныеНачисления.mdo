@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a154bc4c-4cbb-4846-9c1a-3bc786e25420">
+  <producedTypes>
+    <selectionType typeId="83fab5a0-09ea-4428-a6ac-887367b8272b" valueTypeId="92733eec-f931-4f54-a409-0acc237b819f"/>
+    <listType typeId="f9f53569-4090-4ea3-95c7-02fb67fb0596" valueTypeId="17635975-bd7a-49f8-8065-053f438da4e0"/>
+    <managerType typeId="114274d6-ff88-4662-8d0c-f25a165648a7" valueTypeId="20ca8a51-f351-4b13-a68b-a79f42577f10"/>
+    <recordSetType typeId="c0d529c2-8eef-4aa5-a983-6dcbb240bb2e" valueTypeId="be7e6a69-fb2d-4c76-b865-e2bec7d3abf3"/>
+    <recordKeyType typeId="c095ed1f-22a3-4fe7-a829-83948032162e" valueTypeId="48fa5f68-01d7-4c81-8cb5-23403280985c"/>
+    <recordType typeId="e3ce1e5e-ecbc-4e35-a0d7-ecca5e3ff8ae" valueTypeId="7aee9ade-5c98-4deb-844e-db7c3f738eb7"/>
+    <recalcsType typeId="c1926b08-edc2-4255-9eb2-ec00522b485a" valueTypeId="6b6bd2fe-9e05-4175-aebc-f1453ad15bb7"/>
+  </producedTypes>
+  <name>ВКМ_ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <actionPeriod>true</actionPeriod>
+  <basePeriod>true</basePeriod>
+  <schedule>InformationRegister.ВКМ_ГрафикиРаботы</schedule>
+  <scheduleValue>InformationRegister.ВКМ_ГрафикиРаботы.Resource.Значение</scheduleValue>
+  <scheduleDate>InformationRegister.ВКМ_ГрафикиРаботы.Dimension.Дата</scheduleDate>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2a619449-2c6b-484f-89b4-fc9b2dc8a731">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="76ba4fec-6bdf-4aee-b053-78a7b8b86214">
+    <name>ОтработаноДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отработано дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="8069827a-7a07-43de-b817-32936bcd8f92">
+    <name>НормаДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Норма дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="d57f323b-f1ce-41af-a19e-b744752b9130">
+    <name>ИсходныйРазмер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходный размер</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <dimensions uuid="99ea65ad-73f7-47df-b333-e24b931c4fd7">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

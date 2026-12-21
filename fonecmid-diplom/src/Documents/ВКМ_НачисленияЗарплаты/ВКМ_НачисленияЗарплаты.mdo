@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f620005-53d3-4ac4-b0c9-fcc9be192da1">
+  <producedTypes>
+    <objectType typeId="e3516c48-7403-42d0-b229-c1fc18a3b29e" valueTypeId="5e624250-45c8-4f9f-b1e3-5d481a9ed6f6"/>
+    <refType typeId="00287289-f103-4106-9d62-6dc7ac0e3978" valueTypeId="fcdfb3cd-1f98-4726-8790-b7c97805be55"/>
+    <selectionType typeId="54b0f20d-0a4f-46d8-88f8-c8daaee92280" valueTypeId="8746169d-5e66-439d-b56a-09f64d254ea9"/>
+    <listType typeId="ab31b64d-97f1-44b8-8a16-5d1fd04cd99f" valueTypeId="48a0c925-8829-411b-aca3-103244b58f8f"/>
+    <managerType typeId="8afd508c-a227-42e7-b3ff-063d7cde8384" valueTypeId="cf93bd52-56b0-4d46-9a48-edc824aa6f8d"/>
+  </producedTypes>
+  <name>ВКМ_НачисленияЗарплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисление зарплаты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВКМ_НачисленияЗарплаты.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Начисление зарплаты</value>
+  </objectPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>CalculationRegister.ВКМ_ДополнительныеНачисления</registerRecords>
+  <registerRecords>CalculationRegister.ВКМ_ОсновныеНачисления</registerRecords>
+  <registerRecords>CalculationRegister.ВКМ_Удержания</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
