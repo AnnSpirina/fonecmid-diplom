@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="40b32642-ac63-4862-bccd-322b22a5aa40">
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="40b32642-ac63-4862-bccd-322b22a5aa40">
   <producedTypes>
     <objectType typeId="6d564db4-9123-4ad5-9863-9d77a12534dd" valueTypeId="05b04c3e-79db-4501-b249-0134f44a9c36"/>
     <refType typeId="1c38e6ea-2dd8-486a-aa93-48ec3ed86721" valueTypeId="e492e7be-a184-4571-b762-7bae097208f2"/>
@@ -27,8 +27,53 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <realTimePosting>Deny</realTimePosting>
   <registerRecords>CalculationRegister.ВКМ_ДополнительныеНачисления</registerRecords>
   <registerRecords>CalculationRegister.ВКМ_Удержания</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <tabularSections uuid="d5a0a843-9308-4339-a622-931e7ecfd489">
+    <producedTypes>
+      <objectType typeId="1eb161d4-e41e-45e9-a74b-f9ce10d0def4" valueTypeId="1df89146-f32b-48ea-93b8-b976c9aead2c"/>
+      <rowType typeId="fe1d7025-c368-4bd3-a0b8-73448715a73b" valueTypeId="2f9f2431-d1bb-41e6-9c72-85125ab75b64"/>
+    </producedTypes>
+    <name>СписокСотрудников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список сотрудников</value>
+    </synonym>
+    <attributes uuid="5ea85555-0fd0-4ded-b94b-7bb5303d878d">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Пользователи</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="996cedb8-c830-4ca2-bf23-e6c100ade9df">
+      <name>СуммаПремии</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма премии</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
 </mdclass:Document>
