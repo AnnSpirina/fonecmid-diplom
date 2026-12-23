@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d4e3b732-26c3-437c-9c00-6ac9083968ae">
+  <name>ВКМ_ДобавлениеИзменениеКадровыхДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление изменение кадровых данных</value>
+  </synonym>
+</mdclass:Role>

@@ -629,6 +629,9 @@
   <roles>Role.ВКМ_ДобавлениеИзменениеОбслуживаниеКлиента</roles>
   <roles>Role.ВКМ_ЧтениеОбслуживаниеКлиента</roles>
   <roles>Role.ВКМ_МассовоеСозданиеАктов</roles>
+  <roles>Role.ВКМ_ДобавлениеИзменениеЗарплаты</roles>
+  <roles>Role.ВКМ_ЧтениеЗарплаты</roles>
+  <roles>Role.ВКМ_ДобавлениеИзменениеКадровыхДанных</roles>
   <commonTemplates>CommonTemplate.ДанныеПечатиОбщиеРеквизиты</commonTemplates>
   <commonTemplates>CommonTemplate.ДанныеПечатиРегистрСимволов</commonTemplates>
   <commonTemplates>CommonTemplate.ИнструкцияКакВыполнитьНастройкуМакетаOfficeOpen</commonTemplates>

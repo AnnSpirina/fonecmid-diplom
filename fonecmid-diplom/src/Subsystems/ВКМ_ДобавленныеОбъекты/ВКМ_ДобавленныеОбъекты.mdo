@@ -32,4 +32,7 @@
   <content>AccumulationRegister.ВКМ_ВзаиморасчетыССотрудниками</content>
   <content>Document.ВКМ_ВыплатаЗарплаты</content>
   <content>Document.ВКМ_ГрафикОтпусков</content>
+  <content>Role.ВКМ_ДобавлениеИзменениеЗарплаты</content>
+  <content>Role.ВКМ_ЧтениеЗарплаты</content>
+  <content>Role.ВКМ_ДобавлениеИзменениеКадровыхДанных</content>
 </mdclass:Subsystem>
