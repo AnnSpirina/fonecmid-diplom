@@ -35,4 +35,10 @@
   <content>Role.ВКМ_ДобавлениеИзменениеЗарплаты</content>
   <content>Role.ВКМ_ЧтениеЗарплаты</content>
   <content>Role.ВКМ_ДобавлениеИзменениеКадровыхДанных</content>
+  <content>Report.ВКМ_ВыработкаСпециалистов</content>
+  <content>Report.ВКМ_АнализВыставленныхАктов</content>
+  <content>AccumulationRegister.ВКМ_ОказанныеУслуги</content>
+  <content>Report.ВКМ_РасчетыССотрудниками</content>
+  <content>InformationRegister.ВКМ_ЗапланированныеОтпуска</content>
+  <content>Report.ВКМ_РасходЗапланированныхОтпусков</content>
 </mdclass:Subsystem>
