@@ -21,4 +21,6 @@
   <content>DataProcessor.ВКМ_МассовоеСозданиеАктов</content>
   <content>Report.ВКМ_АнализВыставленныхАктов</content>
   <content>AccumulationRegister.ВКМ_ОказанныеУслуги</content>
+  <content>CommandGroup.Основное</content>
+  <content>CommandGroup.ВКМ_СмТакже</content>
 </mdclass:Subsystem>
